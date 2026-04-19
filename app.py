@@ -147,6 +147,16 @@ def external_tasks():
             }
         }), 500
 
+@app.route('/')
+def home():
+    return {
+        "message": "Task API is running",
+        "endpoints": [
+            "/login",
+            "/tasks",
+            "/external-tasks"
+        ]
+    }
 
 # =========================
 # RUN
